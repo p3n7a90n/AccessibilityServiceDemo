@@ -1,6 +1,6 @@
 # Android Accessibility Service Demo
 
-This project demonstrates how **Android AccessibilityService** can be used to track user activities, store data, and display it in a UI.  
+This project demonstrates how [**Android AccessibilityService**](https://developer.android.com/reference/android/accessibilityservice/AccessibilityService) can be used to track user activities, store data, and display it in a UI.  
 
 ⚠️ AccessibilityService is a powerful feature intended to help users with disabilities, but it can also be abused by malicious apps to steal sensitive data or gain control of devices.  
 
