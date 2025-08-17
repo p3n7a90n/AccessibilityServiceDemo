@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">AccessibilityChecker</string>
+    <string name="accessibilty_permission">Grant Accessibility Permission</string>
+    <string name="accessibility_service_description">AccessibilityChecker</string>
+    <string name="accessibility_service_label">AccessibilityChecker</string>
+    <string name="show_services_button_text">Show Enabled Services</string>
+    <string name="card_title">Accessibility Service Checker</string>
+    <string name="card_description">Tap the button to check for enabled accessibility services.</string>
+
+</resources>

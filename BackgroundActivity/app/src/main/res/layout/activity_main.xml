@@ -1,0 +1,65 @@
+<!-- res/layout/activity_main.xml -->
+<androidx.constraintlayout.widget.ConstraintLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F0F4F8"
+    tools:context=".MainActivity">
+
+    <androidx.cardview.widget.CardView
+        android:layout_width="0dp"
+        android:layout_height="wrap_content"
+        app:layout_constraintStart_toStartOf="parent"
+        app:layout_constraintEnd_toEndOf="parent"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintBottom_toBottomOf="parent"
+        android:layout_margin="@dimen/card_margin"
+        app:cardCornerRadius="@dimen/card_corner_radius"
+        app:cardElevation="@dimen/card_elevation">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:gravity="center"
+            android:padding="@dimen/card_padding">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Accessibility Demo"
+                android:textAlignment="center"
+                android:textSize="@dimen/title_text_size"
+                android:textStyle="bold"
+                android:textColor="@android:color/black"
+                android:layout_marginBottom="@dimen/spacing_large"/>
+
+            <Button
+                android:id="@+id/btnGrantAccessibilityPerm"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/accessibilty_permission"
+                android:backgroundTint="@color/blue_500"
+                android:textColor="@color/white"
+                android:elevation="@dimen/button_elevation"
+                android:layout_marginBottom="@dimen/spacing_medium"
+                android:paddingVertical="@dimen/button_padding_vertical"
+                tools:targetApi="l" />
+
+            <Button
+                android:id="@+id/btnShowEnabledServices"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="@string/show_services_button_text"
+                android:backgroundTint="@color/blue_500"
+                android:textColor="@color/white"
+                android:elevation="@dimen/button_elevation"
+                android:paddingVertical="@dimen/button_padding_vertical"
+                tools:targetApi="l" />
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+</androidx.constraintlayout.widget.ConstraintLayout>
